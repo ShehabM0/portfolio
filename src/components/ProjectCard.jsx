@@ -11,6 +11,8 @@ import ExpressIcon from "../assets/tech/express.svg"
 import GraphqlIcon from "../assets/tech/graphql.svg"
 import AndroidIcon from "../assets/tech/android.svg"
 import MongodbIcon from "../assets/tech/mongodb.svg"
+import StripeIcon from "../assets/tech/stripe.svg"
+import NestjsIcon from "../assets/tech/nestjs.svg"
 import NodejsIcon from "../assets/tech/nodejs.svg"
 import PythonIcon from "../assets/tech/python.svg"
 import DjangoIcon from "../assets/tech/django.svg"
@@ -40,9 +42,11 @@ const icons = {
   graphql: { title: "GraphQL", icon: GraphqlIcon },
   android: { title: "Android", icon: AndroidIcon },
   mongodb: { title: "MongoDB", icon: MongodbIcon },
+  nestjs: { title: "NestJS", icon: NestjsIcon },
   nodejs: { title: "NodeJS", icon: NodejsIcon },
   python: { title: "Python", icon: PythonIcon },
   django: { title: "Django", icon: DjangoIcon },
+  stripe: { title: "Stripe", icon: StripeIcon },
   docker: { title: "Docker", icon: DockerIcon },
   render: { title: "Render", icon: RenderIcon },
   opengl: { title: "OpenGL", icon: OpenglIcon },

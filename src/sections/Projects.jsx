@@ -20,6 +20,20 @@ const projects = [
   },
 
   {
+    title: "Courses API",
+    description: "A scalable RESTful API for managing online learning platforms. It handles courses, lessons, categories, enrollments, progress tracking, reviews, payments, and full authentication with role-based access control.",
+    stack: [
+      "typescript",
+      "nestjs",
+      "postgresql",
+      "redis",
+      "stripe",
+      "docker",
+    ],
+    repo: "https://github.com/ShehabM0/courses-api",
+  },
+
+  {
     title: "PassKey+",
     description: "A modern, secure, and lightweight password management application implemented using dual API architecture, supporting both REST and GraphQL.",
     stack: [
