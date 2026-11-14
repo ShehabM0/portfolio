@@ -55,6 +55,15 @@ const courses = [
   },
 
   {
+    title: "Java Developer",
+    description: "A comprehensive, project-based Java development course, covering core Java concepts, object-oriented programming, collections, functional programming, multithreading, and design patterns.",
+    platform: "Hyperskill",
+    instructor: "JetBrains Academy",
+    cert: "https://drive.google.com/file/d/1lStKiADLfAUhlDooS2zi1ISGD9dTVvZk/view?usp=sharing",
+    thumb: "Java Developer",
+  },
+
+  {
     title: "Back-End Development",
     description: "Intensive 35-hour backend course focused on building scalable APIs using modern technologies, including database design, authentication, and server-side architecture.",
     platform: "180-Degree",

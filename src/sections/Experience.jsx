@@ -17,7 +17,7 @@ const experiences = [
     ],
   },
   {
-    title: "Mobile Developer",
+    title: "Full Stack Developer",
     company: "Freelance Remote Project",
     logo: FreelanceLogo,
     period: "Aug 2023 – Dec 2023",
