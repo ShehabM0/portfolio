@@ -64,6 +64,15 @@ const courses = [
   },
 
   {
+    title: "Java Back-End Developer",
+    description: "A comprehensive, project-based backend development course covering Spring Boot, RESTful API development, Spring Security, database integration, ORM with Hibernate and JPA, authentication and authorization, and backend application architecture.",
+    platform: "Hyperskill",
+    instructor: "JetBrains Academy",
+    cert: "https://drive.google.com/file/d/1v54drbd9FaLPnLH8aLBbQxamuqOiKKe_/view?usp=sharing",
+    thumb: "Java Back-end Developer",
+  },
+
+  {
     title: "Back-End Development",
     description: "Intensive 35-hour backend course focused on building scalable APIs using modern technologies, including database design, authentication, and server-side architecture.",
     platform: "180-Degree",
